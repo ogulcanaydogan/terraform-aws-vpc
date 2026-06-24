@@ -14,6 +14,6 @@ output "nat_gateway_ids" {
   value = module.vpc.nat_gateway_ids
 }
 
-output "igw_id" {
-  value = module.vpc.igw_id
+output "internet_gateway_id" {
+  value = module.vpc.internet_gateway_id
 }
